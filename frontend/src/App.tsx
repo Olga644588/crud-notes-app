@@ -38,7 +38,7 @@ export default function App() {
         body: JSON.stringify({ id: 0, content }),
       });
       if (!res.ok) throw new Error(`Не удалось добавить заметку (${res.status})`);
-      await loadNotes(); // после добавления перезагружаем список
+      await loadNotes(); 
     } catch (e) {
       setError(e instanceof Error ? e.message : 'Ошибка при добавлении');
     }
@@ -51,7 +51,7 @@ export default function App() {
       if (!res.ok && res.status !== 204) {
         throw new Error(`Не удалось удалить заметку (${res.status})`);
       }
-      await loadNotes(); // после удаления перезагружаем список
+      await loadNotes(); 
     } catch (e) {
       setError(e instanceof Error ? e.message : 'Ошибка при удалении');
     }
