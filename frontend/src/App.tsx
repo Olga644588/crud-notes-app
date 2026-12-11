@@ -63,7 +63,7 @@ export default function App() {
       <NotesForm onAdd={addNote} />
       {error && <p style={{ color: 'crimson' }}>⚠ {error}</p>}
       {loading && <p>Загрузка…</p>}
-      <button onClick={loadNotes} disabled={loading}>🔄 Обновить</button>
+      <button onClick={loadNotes} disabled={loading}> Обновить</button>
       <NotesList notes={notes} onDelete={deleteNote} />
     </div>
   );
